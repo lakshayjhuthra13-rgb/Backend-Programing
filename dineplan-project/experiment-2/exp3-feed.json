@@ -1,0 +1,93 @@
+[
+  {
+    "eventId": "ALT-536414",
+    "reqId": "DP-1003",
+    "customerName": "Kabir Rao",
+    "action": "altered",
+    "changes": {
+      "Dessert Choice": {
+        "from": "none",
+        "to": "Tiramisu Icecream"
+      }
+    },
+    "snapshot": {
+      "reqId": "DP-1003",
+      "customerName": "Kabir Rao",
+      "phone": "+91-9988776655",
+      "email": "kabir.rao@example.com",
+      "eventType": "Corporate Lunch",
+      "diningZone": "Private VIP Lounge",
+      "mealCourse": "3-Course Executive",
+      "dietaryPreference": "Mixed",
+      "beveragePackage": "Artisan Coffee & Tea",
+      "eventDate": "2026-11-20",
+      "eventTime": "13:00",
+      "guests": 32,
+      "tableCount": 4,
+      "seatsPerTable": 8,
+      "tableShape": "Square",
+      "tableDirection": "South",
+      "roomWidth": 36,
+      "roomHeight": 28,
+      "assignedServer": "Vikram S.",
+      "status": "Pending",
+      "notes": "AV screen required on south wall",
+      "updatedAt": "2026-11-17T06:05:36.414Z",
+      "Dessert Choice": "Tiramisu Icecream"
+    },
+    "changedAt": "2026-11-17T06:05:36.414Z"
+  },
+  {
+    "eventId": "EVT-287272",
+    "reqId": "DP-1002",
+    "customerName": "Meera Iyer",
+    "action": "updated",
+    "changes": {
+      "diningZone": {
+        "from": "Main Atrium",
+        "to": "Private VIP Lounge"
+      },
+      "beveragePackage": {
+        "from": "Fresh Juices",
+        "to": "Craft Cocktails"
+      },
+      "guests": {
+        "from": 18,
+        "to": 60
+      },
+      "tableCount": {
+        "from": 3,
+        "to": 10
+      },
+      "tableShape": {
+        "from": "Rectangle",
+        "to": "Circle"
+      }
+    },
+    "snapshot": {
+      "reqId": "DP-1002",
+      "customerName": "Meera Iyer",
+      "phone": "+91-9876501234",
+      "email": "meera.iyer@example.com",
+      "eventType": "Family Reunion",
+      "diningZone": "Private VIP Lounge",
+      "mealCourse": "Buffet Royal",
+      "dietaryPreference": "Jain & Veg",
+      "beveragePackage": "Craft Cocktails",
+      "eventDate": "2026-11-19",
+      "eventTime": "20:00",
+      "guests": 60,
+      "tableCount": 10,
+      "seatsPerTable": 6,
+      "tableShape": "Circle",
+      "tableDirection": "East",
+      "roomWidth": 28,
+      "roomHeight": 22,
+      "assignedServer": "Priya M.",
+      "status": "Confirmed",
+      "notes": "Keep tables aligned in a single banquet row",
+      "updatedAt": "2026-11-17T06:01:27.270Z"
+    },
+    "changedAt": "2026-11-17T06:01:27.272Z"
+  }
+]
